@@ -61,18 +61,18 @@
 		},
 		{
 			"Name": "MetaHumanCharacter",
-			"Enabled": true
+			"Enabled": false
 		},
 		{
 			"Name": "MetaHumanCalibrationDiagnostics",
-			"Enabled": true,
+			"Enabled": false,
 			"SupportedTargetPlatforms": [
 				"Win64"
 			]
 		},
 		{
 			"Name": "MetaHumanCalibrationProcessing",
-			"Enabled": true,
+			"Enabled": false,
 			"SupportedTargetPlatforms": [
 				"Win64",
 				"Linux"
@@ -80,15 +80,15 @@
 		},
 		{
 			"Name": "MetaHumanCharacterUAF",
-			"Enabled": true
+			"Enabled": false
 		},
 		{
 			"Name": "MetaHumanLiveLink",
-			"Enabled": true
+			"Enabled": false
 		},
 		{
 			"Name": "MetaHumanRuntime",
-			"Enabled": true
+			"Enabled": false
 		},
 		{
 			"Name": "WaterAdvanced",
