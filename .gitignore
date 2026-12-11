@@ -15,3 +15,5 @@ Saved
 
 # FCS REBORN plugin from Fab - not tracked until we migrate to it
 Plugins/Flexiblefae09bb41d8dV20/
+# one-off migration helper
+CleanupOldFCS.bat
