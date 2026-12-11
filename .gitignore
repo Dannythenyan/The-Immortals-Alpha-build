@@ -12,3 +12,6 @@ Saved
 *.suo
 *.xcodeproj
 *.xcworkspace
+
+# FCS REBORN plugin from Fab - not tracked until we migrate to it
+Plugins/Flexiblefae09bb41d8dV20/
