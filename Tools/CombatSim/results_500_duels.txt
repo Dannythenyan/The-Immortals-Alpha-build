@@ -1,0 +1,35 @@
+== CURRENT (r1.0 pw0.3 bd20 hf0.2)
+  1v1 skilled  win 100.0%  len  45.1s  defended  86.7% (parry 82.6%)  hpLeft 182.5
+  1v1 average  win 100.0%  len  50.9s  defended  50.9% (parry 49.3%)  hpLeft 126.2
+  1v1 new      win  97.0%  len  56.6s  defended  22.0% (parry 21.6%)  hpLeft  67.9
+  1v3 skilled  win  71.8%  len 110.4s  defended  69.6% (parry 66.3%)  hpLeft  27.3
+  1v3 average  win   0.0%  len  45.5s  defended  36.0% (parry 34.9%)  hpLeft   0.0
+  1v3 new      win   0.0%  len  34.4s  defended  15.3% (parry 15.0%)  hpLeft   0.0
+== A r0.75 pw0.25 bd35 hf0.38 up1.5
+  1v1 skilled  win 100.0%  len  27.4s  defended  89.1% (parry 42.5%)  hpLeft 191.9
+  1v1 average  win 100.0%  len  28.4s  defended  74.8% (parry 35.0%)  hpLeft 180.8
+  1v1 new      win 100.0%  len  28.7s  defended  56.2% (parry 34.4%)  hpLeft 166.4
+  1v3 skilled  win  99.6%  len  83.0s  defended  68.9% (parry 32.5%)  hpLeft  90.6
+  1v3 average  win  91.2%  len  84.1s  defended  58.0% (parry 26.2%)  hpLeft  49.8
+  1v3 new      win  49.2%  len  71.5s  defended  41.8% (parry 25.6%)  hpLeft  14.2
+== B r0.80 pw0.25 bd35 hf0.38 up1.5
+  1v1 skilled  win 100.0%  len  27.2s  defended  88.1% (parry 46.7%)  hpLeft 191.2
+  1v1 average  win 100.0%  len  27.6s  defended  70.9% (parry 41.0%)  hpLeft 177.9
+  1v1 new      win 100.0%  len  28.5s  defended  48.7% (parry 36.0%)  hpLeft 159.9
+  1v3 skilled  win  99.8%  len  81.0s  defended  69.1% (parry 36.2%)  hpLeft  90.2
+  1v3 average  win  91.0%  len  80.1s  defended  56.3% (parry 33.2%)  hpLeft  46.6
+  1v3 new      win  28.0%  len  63.0s  defended  36.2% (parry 26.4%)  hpLeft   5.9
+== C r0.70 pw0.20 bd35 hf0.38 up1.5
+  1v1 skilled  win 100.0%  len  29.0s  defended  88.2% (parry 34.0%)  hpLeft 191.3
+  1v1 average  win 100.0%  len  30.5s  defended  75.4% (parry 16.4%)  hpLeft 180.8
+  1v1 new      win 100.0%  len  30.5s  defended  58.6% (parry 18.5%)  hpLeft 167.8
+  1v3 skilled  win  99.8%  len  85.8s  defended  67.8% (parry 26.6%)  hpLeft  87.5
+  1v3 average  win  89.8%  len  91.3s  defended  57.7% (parry 12.7%)  hpLeft  46.8
+  1v3 new      win  56.0%  len  80.5s  defended  45.5% (parry 14.1%)  hpLeft  16.9
+== D r0.75 pw0.20 bd30 hf0.38 up1.5
+  1v1 skilled  win 100.0%  len  33.7s  defended  86.6% (parry 35.2%)  hpLeft 187.9
+  1v1 average  win 100.0%  len  35.1s  defended  74.8% (parry 22.9%)  hpLeft 176.5
+  1v1 new      win 100.0%  len  34.8s  defended  56.4% (parry 23.9%)  hpLeft 159.9
+  1v3 skilled  win  97.4%  len  98.9s  defended  67.7% (parry 27.4%)  hpLeft  65.6
+  1v3 average  win  67.2%  len  94.7s  defended  56.4% (parry 17.3%)  hpLeft  23.6
+  1v3 new      win  14.2%  len  68.2s  defended  40.7% (parry 17.7%)  hpLeft   3.0
