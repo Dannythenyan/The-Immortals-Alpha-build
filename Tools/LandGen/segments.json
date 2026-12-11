@@ -1,0 +1,9 @@
+[
+ {"name":"S1_Heartland_West","desc":"Luminaria, Sovern Rift port, Umbra Hold, south peninsula (around the existing cape)","rect_px":[630,420,930,780]},
+ {"name":"S2_Volcanic_North","desc":"Volcano, Iron Sluice, Iron-Throne Bastion","rect_px":[580,230,1120,480]},
+ {"name":"S3_East_Mires","desc":"Stillmire, Fetid Ossuary, Fungal Grove","rect_px":[1000,250,1400,720]},
+ {"name":"S4_Frozen_Wastes","desc":"Frozen Wastes of Vor","rect_px":[380,60,1200,300]},
+ {"name":"S5_Azara","desc":"Azara, the Western Continent","rect_px":[60,240,560,900]},
+ {"name":"S6_Celestial_East","desc":"Celestial East Ostoria","rect_px":[1500,130,2000,740]},
+ {"name":"S7_Southern_Reach","desc":"Southern Reach / Jungle Wilds","rect_px":[960,670,1640,900]}
+]

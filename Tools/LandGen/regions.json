@@ -1,0 +1,203 @@
+{
+ "mountains": [
+  {
+   "name": "Frozen Wastes of Vor",
+   "x": 670,
+   "y": 170,
+   "r": 230,
+   "h": 1540
+  },
+  {
+   "name": "Volcanic north (Iron range)",
+   "x": 760,
+   "y": 340,
+   "r": 170,
+   "h": 979
+  },
+  {
+   "name": "Iron Sluice highlands",
+   "x": 960,
+   "y": 345,
+   "r": 90,
+   "h": 489
+  },
+  {
+   "name": "Azara north range",
+   "x": 210,
+   "y": 390,
+   "r": 140,
+   "h": 1120
+  },
+  {
+   "name": "Azara south range",
+   "x": 190,
+   "y": 750,
+   "r": 170,
+   "h": 1260
+  },
+  {
+   "name": "Celestial crystal peaks",
+   "x": 1780,
+   "y": 310,
+   "r": 200,
+   "h": 1680
+  },
+  {
+   "name": "Ostoria south hills",
+   "x": 1700,
+   "y": 560,
+   "r": 160,
+   "h": 560
+  },
+  {
+   "name": "Luminaria uplands",
+   "x": 780,
+   "y": 540,
+   "r": 120,
+   "h": 224
+  },
+  {
+   "name": "Southern Reach hills",
+   "x": 1260,
+   "y": 800,
+   "r": 160,
+   "h": 350
+  }
+ ],
+ "flats": [
+  {
+   "name": "The Stillmire",
+   "x": 1240,
+   "y": 500,
+   "r": 110,
+   "h": 2.5
+  },
+  {
+   "name": "Fetid Ossuary lowland",
+   "x": 1180,
+   "y": 605,
+   "r": 120,
+   "h": 6
+  },
+  {
+   "name": "Fungal Grove",
+   "x": 1320,
+   "y": 390,
+   "r": 100,
+   "h": 12
+  }
+ ],
+ "peaks": [
+  {
+   "name": "Volcano",
+   "x": 760,
+   "y": 325,
+   "r": 95,
+   "h": 1600
+  },
+  {
+   "name": "Southern jungle volcano",
+   "x": 1430,
+   "y": 735,
+   "r": 45,
+   "h": 700
+  },
+  {
+   "name": "Ocean of Ash isle volcano",
+   "x": 630,
+   "y": 570,
+   "r": 18,
+   "h": 240
+  }
+ ],
+ "terraces": [
+  {
+   "name": "Azara mesas",
+   "x": 170,
+   "y": 620,
+   "r": 170,
+   "step": 40
+  }
+ ],
+ "carves": [
+  {
+   "name": "The Sovern Rift (sea fjord from the Ocean of Ash; port town on its north shore at the head)",
+   "pts": [
+    [
+     620,
+     488
+    ],
+    [
+     670,
+     480
+    ],
+    [
+     720,
+     470
+    ],
+    [
+     760,
+     464
+    ],
+    [
+     798,
+     460
+    ]
+   ],
+   "w": 9,
+   "depth": -18
+  }
+ ],
+ "pois": [
+  {
+   "name": "The Luminaria (placeholder tower)",
+   "x": 780,
+   "y": 538
+  },
+  {
+   "name": "Sovern Rift port town (choke point)",
+   "x": 765,
+   "y": 452
+  },
+  {
+   "name": "Loom of Light (floating isles above the inner sea)",
+   "x": 995,
+   "y": 455
+  },
+  {
+   "name": "Umbra Hold",
+   "x": 850,
+   "y": 452
+  },
+  {
+   "name": "The Iron Sluice",
+   "x": 965,
+   "y": 360
+  },
+  {
+   "name": "Iron-Throne Bastion",
+   "x": 1070,
+   "y": 390
+  },
+  {
+   "name": "The Fungal Grove",
+   "x": 1310,
+   "y": 380
+  },
+  {
+   "name": "The Stillmire",
+   "x": 1240,
+   "y": 505
+  },
+  {
+   "name": "The Fetid Ossuary",
+   "x": 1200,
+   "y": 605
+  },
+  {
+   "name": "Lighthouse cape (current land)",
+   "x": 660,
+   "y": 635
+  }
+ ]
+}
