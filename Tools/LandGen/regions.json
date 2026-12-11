@@ -62,6 +62,14 @@
    "y": 800,
    "r": 160,
    "h": 350
+  },
+  {
+   "name": "Sovern Rift crags (dark broken rock around the rift)",
+   "x": 705,
+   "y": 452,
+   "r": 55,
+   "h": 320,
+   "fall": 1.2
   }
  ],
  "flats": [
@@ -103,11 +111,18 @@
    "h": 700
   },
   {
-   "name": "Ocean of Ash isle volcano",
-   "x": 630,
+   "name": "Ash isle volcano A",
+   "x": 633,
+   "y": 523,
+   "r": 10,
+   "h": 160
+  },
+  {
+   "name": "Ash isle volcano B",
+   "x": 623,
    "y": 570,
-   "r": 18,
-   "h": 240
+   "r": 13,
+   "h": 220
   }
  ],
  "terraces": [
@@ -121,31 +136,50 @@
  ],
  "carves": [
   {
-   "name": "The Sovern Rift (sea fjord from the Ocean of Ash; port town on its north shore at the head)",
+   "name": "The Sovern Rift (sea rift cut into the west coast; port town at its mouth)",
    "pts": [
     [
-     620,
-     488
+     635,
+     457
     ],
     [
-     670,
-     480
+     660,
+     455
     ],
     [
-     720,
-     470
+     685,
+     456
     ],
     [
-     760,
-     464
+     708,
+     459
     ],
     [
-     798,
-     460
+     728,
+     463
     ]
    ],
-   "w": 9,
-   "depth": -18
+   "w": 7,
+   "depth": -20
+  },
+  {
+   "name": "Loom Strait (ship passage from the inner sea to the southern ocean)",
+   "pts": [
+    [
+     1006,
+     572
+    ],
+    [
+     1010,
+     605
+    ],
+    [
+     1015,
+     638
+    ]
+   ],
+   "w": 10,
+   "depth": -25
   }
  ],
  "pois": [
@@ -156,8 +190,8 @@
   },
   {
    "name": "Sovern Rift port town (choke point)",
-   "x": 765,
-   "y": 452
+   "x": 672,
+   "y": 447
   },
   {
    "name": "Loom of Light (floating isles above the inner sea)",
@@ -198,6 +232,175 @@
    "name": "Lighthouse cape (current land)",
    "x": 660,
    "y": 635
+  }
+ ],
+ "fills": [
+  {
+   "name": "Rocky coast north of the lighthouse (matches the painted coastline)",
+   "pts": [
+    [
+     664,
+     484
+    ],
+    [
+     652,
+     491
+    ],
+    [
+     646,
+     506
+    ],
+    [
+     649,
+     530
+    ],
+    [
+     657,
+     552
+    ],
+    [
+     660,
+     576
+    ],
+    [
+     663,
+     600
+    ],
+    [
+     670,
+     616
+    ],
+    [
+     688,
+     616
+    ],
+    [
+     702,
+     560
+    ],
+    [
+     700,
+     500
+    ],
+    [
+     682,
+     486
+    ]
+   ]
+  },
+  {
+   "name": "Ash isle 1",
+   "pts": [
+    [
+     626,
+     516
+    ],
+    [
+     640,
+     512
+    ],
+    [
+     646,
+     526
+    ],
+    [
+     634,
+     534
+    ],
+    [
+     623,
+     528
+    ]
+   ]
+  },
+  {
+   "name": "Ash isle 2",
+   "pts": [
+    [
+     608,
+     560
+    ],
+    [
+     628,
+     556
+    ],
+    [
+     640,
+     570
+    ],
+    [
+     626,
+     586
+    ],
+    [
+     608,
+     580
+    ]
+   ]
+  },
+  {
+   "name": "Ash isle 3",
+   "pts": [
+    [
+     635,
+     540
+    ],
+    [
+     650,
+     536
+    ],
+    [
+     654,
+     548
+    ],
+    [
+     640,
+     554
+    ]
+   ]
+  },
+  {
+   "name": "Rift south shore (land runs up to the rift)",
+   "pts": [
+    [
+     634,
+     464
+    ],
+    [
+     660,
+     462
+    ],
+    [
+     688,
+     461
+    ],
+    [
+     690,
+     496
+    ],
+    [
+     660,
+     496
+    ],
+    [
+     644,
+     490
+    ],
+    [
+     634,
+     478
+    ]
+   ]
+  }
+ ],
+ "rings": [
+  {
+   "name": "Sovern Rift crater rim",
+   "x": 712,
+   "y": 428,
+   "r": 24,
+   "w": 7,
+   "h": 150
   }
  ]
 }

@@ -7,6 +7,9 @@ M_PER_PX = float(os.environ.get('M_PER_PX', 32.0))   # metres per map pixel (fit
 RES = float(os.environ.get('RES', 20.0))              # metres per output sample
 mask_px = cv2.imread('land_mask_padded.png', 0)
 OFF = 60  # padding offset in map px
+R = json.load(open('regions.json'))
+for f in R.get('fills',[]):
+    cv2.fillPoly(mask_px, [np.array(f['pts'],np.int32)], 255)
 PH, PW = mask_px.shape
 W = int(PW*M_PER_PX/RES); H = int(PH*M_PER_PX/RES)
 s = M_PER_PX/RES  # samples per map px
@@ -58,6 +61,12 @@ for r in R['peaks']:          # volcanoes / singular peaks (cone + crater)
     cone = np.clip(1 - d/(r['r']*M_PER_PX), 0, 1)**1.6 * r['h']
     crater = np.clip(1 - d/(r['r']*M_PER_PX*0.08),0,1)*r['h']*0.12
     h = np.maximum(h, np.where(land>0, cone - crater + 3, h))
+
+for r in R.get('rings',[]):    # crater rims
+    yy, xx = np.mgrid[0:H,0:W].astype(np.float32)
+    d = np.abs(np.hypot(xx/s - r['x'], yy/s - r['y']) - r['r'])/r['w']
+    rim = np.clip(1-d,0,1)**1.5 * r['h'] * (0.7+0.3*ridge)
+    h = np.where(land>0, np.maximum(h, h*0.4 + rim), h)
 for r in R.get('terraces',[]): # Azara mesas
     w = blob(r['x'], r['y'], r['r'], 1.0)
     step = r['step']; t = np.floor(h/step)*step + np.clip((h % step)/step*4-3,0,1)*step

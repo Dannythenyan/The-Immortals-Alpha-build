@@ -1,0 +1,3 @@
+{"note":"existing land (X north, Y east) mapped to the west lobe; X=350000 is its north coast at map y=400, Y=-380960 is its west edge at map x=585",
+ "m_per_px":43, "map_px":[585,400], "ue_cm":[350000,-380960],
+ "existing_rect_cm":[-652730,-380960,831780,616100]}

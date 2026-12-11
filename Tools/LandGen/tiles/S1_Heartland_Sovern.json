@@ -1,0 +1,27 @@
+{
+ "name": "S1_Heartland_Sovern",
+ "resolution": [
+  3571,
+  3826
+ ],
+ "components": [
+  14,
+  15
+ ],
+ "location_cm": [
+  -768000.0,
+  -488460.0,
+  264760.0
+ ],
+ "scale": [
+  500.0,
+  500.0,
+  400.0
+ ],
+ "section_size": 255,
+ "sections_per_component": 1,
+ "h_range_m": [
+  -185.7544708251953,
+  1343.6397406560177
+ ]
+}
