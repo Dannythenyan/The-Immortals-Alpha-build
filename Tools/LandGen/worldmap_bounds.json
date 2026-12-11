@@ -1,0 +1,20 @@
+{
+ "texture": "T_WorldMap_Realms",
+ "size_px": [
+  1955,
+  830
+ ],
+ "note": "UE X = north (map up), UE Y = east (map right). Map pixel (u,v) -> X = 2070000 - v*4300, Y = -2896460 + u*4300 (cm)",
+ "top_left_XY_cm": [
+  2070000,
+  -2896460
+ ],
+ "bottom_right_XY_cm": [
+  -1499000,
+  5510040
+ ],
+ "world_min_X": -1499000,
+ "world_max_X": 2070000,
+ "world_min_Y": -2896460,
+ "world_max_Y": 5510040
+}
