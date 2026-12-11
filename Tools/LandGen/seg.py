@@ -38,6 +38,8 @@ for fl in RJ.get('flats',[]):
     if 'Fungal' in fl['name']: continue
     dfl=np.hypot(mpx-(fl['x']-60),mpy-(fl['y']-60)); dirt=np.maximum(dirt,np.clip(1-dfl/(fl['r']*0.9),0,1)*0.8)
 grass=np.clip(1-rock-rocktwo-dirt,0,1)
+desert=np.clip((520-mpx)/40,0,1)*(out>0)   # Azara: sandy desert ground
+dirt=dirt+grass*desert; grass=grass*(1-desert)
 W=np.stack([dirt,grass,rock,rocktwo])
 if inside.any(): W=np.where(inside[None],np.stack([np.ones_like(out),0*out,0*out,0*out]),W)
 W=W/np.maximum(W.sum(0),1e-6)
