@@ -33,6 +33,10 @@ rock=np.maximum(ss(0.45,0.85,slope),ss(650,950,out))
 dv=np.hypot(mpx-700,mpy-265); dr=np.hypot(mpx-640,mpy-390)
 rocktwo=np.maximum(np.clip(1-dv/120,0,1)**0.7,np.clip(1-dr/45,0,1))*(out>3)
 dirt=(out<5).astype(np.float32)
+RJ=json.load(open('regions.json'))
+for fl in RJ.get('flats',[]):
+    if 'Fungal' in fl['name']: continue
+    dfl=np.hypot(mpx-(fl['x']-60),mpy-(fl['y']-60)); dirt=np.maximum(dirt,np.clip(1-dfl/(fl['r']*0.9),0,1)*0.8)
 grass=np.clip(1-rock-rocktwo-dirt,0,1)
 W=np.stack([dirt,grass,rock,rocktwo])
 if inside.any(): W=np.where(inside[None],np.stack([np.ones_like(out),0*out,0*out,0*out]),W)
