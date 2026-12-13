@@ -17,3 +17,6 @@ Saved
 Plugins/Flexiblefae09bb41d8dV20/
 # one-off migration helper
 CleanupOldFCS.bat
+
+# Free Fantasy Weapon Sample Pack (Fab) showcase content - the weapons we use were moved to Content/Immortals/Weapons
+Content/Weapon_Pack/
